@@ -1,0 +1,19 @@
+# Hasil kompilasi Nuitka
+dist/
+build/
+*.build/
+*.dist/
+*.onefile-bin
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+venv_build/
+.venv/
+
+# Sampah editor / sistem
+.DS_Store
+*.swp
+*.log
+

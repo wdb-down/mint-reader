@@ -1,0 +1,14 @@
+# Mint Reader — dependensi inti
+PyQt6>=6.4
+PyQt6-WebEngine>=6.4
+EbookLib>=0.18
+beautifulsoup4>=4.11
+lxml>=4.9
+chardet>=5.0
+
+# Opsional (menambah format/fitur):
+#   pip install pymupdf    PDF tercepat (tanpa ini: poppler-utils / ghostscript)
+#   pip install mobi       MOBI/AZW3 lewat KindleUnpack
+#   pip install markdown   berkas Markdown
+#   pip install rarfile    CBR (butuh unrar atau bsdtar di sistem)
+
